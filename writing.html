@@ -1,0 +1,33 @@
+---
+layout: default
+nav: writing
+title: Writing
+permalink: /writing/
+---
+<div class="page-head">
+  <h1 class="page-title">Writing</h1>
+  <p class="page-intro">Selected pieces are finished case studies. Notebook entries are work in progress from the field study. Research is the framework underneath both.</p>
+</div>
+
+<nav class="tabs" aria-label="Categories">
+  <button type="button" data-tab="All" aria-pressed="true">All</button>
+  <button type="button" data-tab="Selected" aria-pressed="false">Selected</button>
+  <button type="button" data-tab="Notebook" aria-pressed="false">Notebook</button>
+  <button type="button" data-tab="Research" aria-pressed="false">Research</button>
+</nav>
+
+{% if site.posts.size > 0 %}
+<section class="rows" id="rows">
+  {% for post in site.posts %}
+  <a class="row" href="{{ post.url | relative_url }}" data-cat="{{ post.category }}">
+    {% include date.html date=post.date %}
+    <span class="row-cat">{{ post.category }}</span>
+    <span class="row-body"><span class="row-title">{{ post.title }}</span><span class="row-text">{{ post.summary | default: post.excerpt | strip_html | truncatewords: 22 }}</span></span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+  {% endfor %}
+</section>
+<p class="empty" hidden>Nothing in this category yet.</p>
+{% else %}
+<p class="empty">The first entries are on their way.</p>
+{% endif %}

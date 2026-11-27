@@ -1,0 +1,47 @@
+---
+layout: default
+nav: home
+title: Xin Zheng
+---
+<section class="hero">
+  <div>
+    <p class="kicker">Econometrician in Munich</p>
+    <h1 class="hero-title">AI made data analysis cheap. Judgment is still expensive.</h1>
+    <p class="hero-text">I work on when an AI-assisted analysis can be trusted and when it quietly misleads, with causal inference as the test. This site is my open notebook, written mainly for small and mid-sized businesses in Germany.</p>
+  </div>
+  <aside class="now">
+    <p class="now-title"><strong>Now:</strong><br>mapping the data decisions Mittelstand owners get wrong</p>
+    <p class="now-text">A three-month field study, from trade press and owner forums to first interviews. Updated every week.</p>
+    <a href="{{ '/writing/' | relative_url }}">Read the notebook →</a>
+  </aside>
+</section>
+
+<section class="filterbar" aria-label="Filter entries">
+  <div class="checks">
+    <label><input type="checkbox" value="Selected" checked> Selected</label>
+    <label><input type="checkbox" value="Notebook" checked> Notebook</label>
+    <label><input type="checkbox" value="Research" checked> Research</label>
+  </div>
+  <div class="views">
+    <button type="button" data-view="grid" aria-label="Grid view" aria-pressed="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect width="4" height="4"/><rect x="5" width="4" height="4"/><rect x="10" width="4" height="4"/><rect y="5" width="4" height="4"/><rect x="5" y="5" width="4" height="4"/><rect x="10" y="5" width="4" height="4"/></svg></button>
+    <button type="button" data-view="list" aria-label="List view" aria-pressed="false"><svg width="16" height="12" viewBox="0 0 16 12" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 1h16M0 6h16M0 11h16"/></svg></button>
+  </div>
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="entries is-grid" id="entries">
+  {% for post in site.posts %}
+  <article class="entry" data-cat="{{ post.category }}">
+    <p class="label">{{ post.category }}</p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    {% if post.meta %}<p class="meta">{{ post.meta }}</p>{% endif %}
+    <p class="summary">{{ post.summary | default: post.excerpt | strip_html | truncatewords: 45 }}</p>
+    <p class="entry-date"><span class="wd">{{ post.date | date: "%A" }}</span>{% include date.html date=post.date %}</p>
+    <a class="more" href="{{ post.url | relative_url }}">Read →</a>
+  </article>
+  {% endfor %}
+</section>
+<p class="empty" hidden>Nothing in this selection. Tick at least one category.</p>
+{% else %}
+<p class="empty">The first entries are on their way.</p>
+{% endif %}

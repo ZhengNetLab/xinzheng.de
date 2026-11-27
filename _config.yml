@@ -1,0 +1,25 @@
+title: Xin Zheng
+description: Econometrician in Munich. When can an analysis done with AI be trusted?
+url: https://xinzheng.de
+lang: en
+email: "xinecon@gmail.com"          # z. B. hallo@xinzheng.de
+linkedin: "linkedin.com/in/xin-zheng-a2aa523b6"
+github: "zhenglabnet.github.io"
+scholar: ""
+orcid: ""
+cv_pdf: ""          # z. B. /assets/cv.pdf (Datei in assets/ hochladen)
+
+markdown: kramdown
+permalink: /writing/:year/:month/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

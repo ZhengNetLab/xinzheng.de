@@ -1,0 +1,14 @@
+<header class="site-header wrap">
+  <a class="mark" href="{{ '/' | relative_url }}" aria-label="Home">
+    <svg width="34" height="14" viewBox="0 0 34 14" aria-hidden="true"><rect x="0" y="1" width="12" height="12" fill="#fff"/><path d="M17 2 L27 12 M27 2 L17 12" stroke="#fff" stroke-width="2.4"/><circle cx="31" cy="7" r="2.4" fill="#fff"/></svg>
+  </a>
+  <div class="navs">
+    <nav class="nav">
+      <a class="name" href="{{ '/' | relative_url }}">Xin Zheng</a>
+      <a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} class="active" aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/writing/' | relative_url }}"{% if page.nav == 'writing' %} class="active" aria-current="page"{% endif %}>Writing</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.nav == 'about' %} class="active" aria-current="page"{% endif %}>About</a>
+    </nav>
+  </div>
+  <a class="cta" href="{{ '/about/' | relative_url }}#contact">CV &amp; Contact</a>
+</header>
