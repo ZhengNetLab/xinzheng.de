@@ -1,11 +1,11 @@
 # Add projects in display order. Each entry has title, summary, and github (a full repository URL).
 # The first three entries also appear on the home page.
-- title: chatcli
-  summary: Chat with models from several AI providers through one terminal interface.
-  github: https://github.com/ZhengNetLab/chatcli
-- title: deepdict-anki
-  summary: Look up words in German and Chinese at the command line and export them as Anki flashcards.
-  github: https://github.com/ZhengNetLab/deepdict-anki
-- title: vocab-master
-  summary: Maintain a German vocabulary list in Markdown, with automatic sorting and duplicate detection.
-  github: https://github.com/ZhengNetLab/vocab-master
+- title: uplift-modeling
+  summary: Use the Criteo uplift dataset to identify who is more likely to visit because they saw an ad.
+  github: https://github.com/ZhengNetLab/uplift-modeling
+- title: Sprechprobe
+  summary: Practice speaking German by taking one role in scripted dialogues with audio.
+  github: https://github.com/ZhengNetLab/Sprechprobe
+- title: Ottobook
+  summary: Read EPUB, text, and Markdown files, look up words in context, and export vocabulary to Anki.
+  github: https://github.com/ZhengNetLab/Ottobook
