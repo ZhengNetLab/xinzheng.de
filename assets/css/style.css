@@ -74,6 +74,9 @@ img{max-width:100%;height:auto}
 .entries.is-list .entry-date .d,.entries.is-list .entry-date .m{font-size:32px}
 .empty{margin:40px 0 0;font-size:20px}
 
+.home-projects{margin-top:72px}
+.project-title,.project-summary{margin:0}
+
 /* Writing */
 .page-head{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:flex-end;justify-content:space-between}
 .page-title{margin:0;font-size:clamp(44px,7vw,88px);line-height:1;font-weight:800;letter-spacing:-.03em}

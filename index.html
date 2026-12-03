@@ -45,3 +45,9 @@ title: Xin Zheng
 {% else %}
 <p class="empty">The first entries are on their way.</p>
 {% endif %}
+
+<section class="home-projects" aria-labelledby="projects-title">
+  <h2 class="section-title" id="projects-title">Projects</h2>
+  {% include project-list.html limit=3 heading_tag="h3" %}
+  <p><a class="more" href="{{ '/projects/' | relative_url }}">View projects</a></p>
+</section>

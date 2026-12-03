@@ -1,0 +1,14 @@
+{% if site.data.projects.size > 0 %}
+{% assign project_limit = include.limit | default: site.data.projects.size %}
+<div class="rows">
+  {% for project in site.data.projects limit:project_limit %}
+  <article class="row">
+    <div class="row-body">
+      <{{ include.heading_tag }} class="row-title project-title">{{ project.title | escape }}</{{ include.heading_tag }}>
+      <p class="row-text project-summary">{{ project.summary | escape }}</p>
+      <a class="more" href="{{ project.github | escape }}" aria-label="View on GitHub ({{ project.title | escape }})">View on GitHub</a>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endif %}
