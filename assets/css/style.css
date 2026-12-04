@@ -39,6 +39,14 @@ img{max-width:100%;height:auto}
 .now-text{margin:16px 0 0;font-size:15px;color:var(--ink)}
 .now a{display:inline-block;margin-top:12px;font-size:15px;font-weight:500;color:var(--red)}
 
+.home-life{margin-top:clamp(36px,6vw,64px);border-top:1px solid var(--ink);padding-top:24px}
+.home-life > p{max-width:48ch;margin:0}
+.life-channels{display:flex;flex-wrap:wrap;gap:8px 24px;padding:0;list-style:none}
+.life-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.life-photos figure{margin:0}
+.life-photos img{display:block;width:100%}
+.life-photos figcaption{margin-top:6px;color:var(--grey);font-size:15px}
+
 .filterbar{margin-top:72px;border:1px solid var(--ink);display:flex}
 .checks{flex:1;display:flex;flex-wrap:wrap;gap:12px 48px;padding:16px}
 .checks label{display:flex;gap:10px;align-items:center;font-size:15px;cursor:pointer}
@@ -76,6 +84,9 @@ img{max-width:100%;height:auto}
 
 .home-projects{margin-top:72px}
 .project-title,.project-summary{margin:0}
+.project-figure{margin:14px 0 0}
+.project-figure img{display:block;width:auto;height:auto;max-height:34rem}
+.project-figure figcaption{margin-top:8px;max-width:48em;font-size:15px;color:var(--grey)}
 
 /* Writing */
 .page-head{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:flex-end;justify-content:space-between}

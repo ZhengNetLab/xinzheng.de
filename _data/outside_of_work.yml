@@ -1,0 +1,5 @@
+# Channel entries use name and url.
+channels: []
+
+# Photo entries use path, alt, and an optional caption.
+photos: []

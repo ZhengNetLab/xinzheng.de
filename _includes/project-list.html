@@ -7,6 +7,12 @@
       <{{ include.heading_tag }} class="row-title project-title">{{ project.title | escape }}</{{ include.heading_tag }}>
       <p class="row-text project-summary">{{ project.summary | escape }}</p>
       <a class="more" href="{{ project.github | escape }}" aria-label="View on GitHub ({{ project.title | escape }})">View on GitHub</a>
+      {% if include.show_images and project.image %}
+      <figure class="project-figure">
+        <img src="{{ project.image.path | relative_url }}" alt="{{ project.image.alt | escape }}" width="{{ project.image.width }}" height="{{ project.image.height }}" loading="lazy" decoding="async">
+        {% if project.image.caption %}<figcaption>{{ project.image.caption | escape }}</figcaption>{% endif %}
+      </figure>
+      {% endif %}
     </div>
   </article>
   {% endfor %}

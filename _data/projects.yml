@@ -3,9 +3,26 @@
 - title: uplift-modeling
   summary: Use the Criteo uplift dataset to identify who is more likely to visit because they saw an ad.
   github: https://github.com/ZhengNetLab/uplift-modeling
+  image:
+    path: /assets/projects/uplift-budget-curve.png
+    alt: Budget curves showing how many incremental visits each model captures as more users are targeted.
+    width: 737
+    height: 563
+    caption: On the Criteo test set, targeting the top 10% with the S-learner captures 77% of incremental visits, compared with 66% for a response model.
 - title: Sprechprobe
   summary: Practice spoken German through scripted audio dialogues, with reviews scheduled according to your personal memory curve.
   github: https://github.com/ZhengNetLab/Sprechprobe
+  image:
+    path: /assets/projects/sprechprobe-review.png
+    alt: Two illustrative memory curves show that weaker recall reaches the review threshold sooner than stronger recall.
+    width: 912
+    height: 564
+    caption: Illustration of how a scene can be scheduled sooner or later based on recall.
 - title: Ottobook
   summary: Read EPUB, text, and Markdown files, look up words in context, and export vocabulary to Anki.
   github: https://github.com/ZhengNetLab/Ottobook
+  image:
+    path: /assets/projects/ottobook-lookup.webp
+    alt: Ottobook explains the German verb aussehen in the sentence where it appears and offers to add it to a flashcard.
+    width: 972
+    height: 1296

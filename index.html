@@ -16,6 +16,30 @@ title: Xin Zheng
   </aside>
 </section>
 
+{% assign life = site.data.outside_of_work %}
+<section class="home-life" id="outside-of-work" aria-labelledby="outside-of-work-title">
+  <h2 class="section-title" id="outside-of-work-title">Outside of Work</h2>
+  <p>I make short videos for Chinese speakers learning German, using stories about everyday life and culture in Germany.</p>
+  {% if life.channels.size > 0 %}
+  <ul class="life-channels" aria-label="German learning videos">
+    {% for channel in life.channels %}
+    <li><a href="{{ channel.url | escape }}">{{ channel.name | escape }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if life.photos.size > 0 %}
+  <h3>Photos</h3>
+  <div class="life-photos">
+    {% for photo in life.photos %}
+    <figure>
+      <img src="{{ photo.path | relative_url | escape }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+      {% if photo.caption %}<figcaption>{{ photo.caption | escape }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+
 <section class="filterbar" aria-label="Filter entries">
   <div class="checks">
     <label><input type="checkbox" value="Selected" checked> Selected</label>
