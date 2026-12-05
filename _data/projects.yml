@@ -14,15 +14,15 @@
   github: https://github.com/ZhengNetLab/Sprechprobe
   image:
     path: /assets/projects/sprechprobe-review.png
-    alt: Two illustrative memory curves show that weaker recall reaches the review threshold sooner than stronger recall.
-    width: 912
-    height: 564
-    caption: Illustration of how a scene can be scheduled sooner or later based on recall.
-- title: Ottobook
-  summary: Read EPUB, text, and Markdown files, look up words in context, and export vocabulary to Anki.
-  github: https://github.com/ZhengNetLab/Ottobook
+    alt: Sprechprobe shows audio prompts, sample German answers, and three options for rating a dialogue.
+    width: 1080
+    height: 2206
+    caption: Rate each dialogue to help schedule its next review.
+- title: Ottonews
+  summary: A daily German news briefing that learns your interests from article ratings and adjusts reading difficulty based on the words you look up.
+  github: https://github.com/ZhengNetLab/Ottonews
   image:
-    path: /assets/projects/ottobook-lookup.webp
-    alt: Ottobook explains the German verb aussehen in the sentence where it appears and offers to add it to a flashcard.
-    width: 972
-    height: 1296
+    path: /assets/projects/ottonews-briefing.png
+    alt: Article ratings guide story selection and word lookups guide reading difficulty for the daily German briefing.
+    width: 960
+    height: 491
