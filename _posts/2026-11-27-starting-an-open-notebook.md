@@ -1,24 +1,18 @@
 ---
 title: "Starting an open notebook"
 category: Notebook
-meta: "Field notes, 3 min"
-summary: "Why this site exists, who it is for, and what the next three months of field work will look like."
+meta: "Site introduction"
+summary: "An open notebook on using AI in data science, checking its work, and deciding what the evidence supports."
 ---
 
-AI has made data analysis cheap. Anyone can upload a spreadsheet to a chatbot and get a regression, a chart and a confident conclusion in a minute. What has not become cheap is judgment: knowing whether the question was the right one, whether the number is an effect or a coincidence, and whether the AI's answer can be trusted at all.
+An AI tool can turn a spreadsheet into a regression, a chart, and an explanation in minutes. The harder questions are familiar to any data scientist. Does the dataset capture what we care about? Do the assumptions hold? Does the result support the decision we want to make?
 
-That is the problem this site works on.
+This notebook follows those questions through practical projects. I’m interested in where AI helps, from framing a question and exploring data to writing code and explaining results. I also want to see which checks catch errors that a polished answer can hide.
 
-## Who it is for
+## What I plan to document
 
-Mainly small and mid-sized businesses in Germany. They have real data, from sales records to production logs, and real decisions to make. They rarely have an in-house data scientist, and a consultancy is often too expensive for the question at hand.
+I’ll work through examples with public data where possible. Each case study will start with the question and explain the assumptions, the workflow, and the checks behind the conclusion. Where I use AI, I’ll show what it contributed and how I checked its output.
 
-## What happens next
+## Where causal inference fits
 
-For the next three months I am running a field study:
-
-1. **Reading.** Trade magazines, chamber of commerce surveys and owner forums, to collect the data decisions owners actually struggle with, in their own words.
-2. **Case studies.** Turning the most common problems into worked examples with public data: what an AI tool says, where it goes wrong, and what a careful analysis shows instead.
-3. **Conversations.** The first interviews with business owners, in German.
-
-Everything will be published here as it happens, including the parts that do not work.
+My uplift modeling project illustrates the kind of question I want to explore. A model can rank people by how likely they are to visit a website after seeing an ad. If the aim is to generate extra visits, the decision depends on whose behavior the ad is likely to change. The workflow begins by deciding which of those quantities the analysis needs to estimate.

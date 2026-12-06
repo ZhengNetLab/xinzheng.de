@@ -6,38 +6,14 @@ title: Xin Zheng
 <section class="hero">
   <div>
     <p class="kicker">Econometrician in Munich</p>
-    <h1 class="hero-title">AI made data analysis cheap. Judgment is still expensive.</h1>
-    <p class="hero-text">I work on when an AI-assisted analysis can be trusted and when it quietly misleads, with causal inference as the test. This site is my open notebook, written mainly for small and mid-sized businesses in Germany.</p>
+    <h1 class="hero-title">Data science in the age of AI</h1>
+    <p class="hero-text">I use this open notebook to explore how AI fits into everyday data science, from framing a question to checking the results. I draw on econometrics and causal inference to test when an analysis supports the conclusions we draw from it.</p>
   </div>
   <aside class="now">
-    <p class="now-title"><strong>Now:</strong><br>mapping the data decisions Mittelstand owners get wrong</p>
-    <p class="now-text">A three-month field study, from trade press and owner forums to first interviews. Updated every week.</p>
-    <a href="{{ '/writing/' | relative_url }}">Read the notebook →</a>
+    <p class="now-title"><strong>Project spotlight</strong><br>Who visits because they saw an ad?</p>
+    <p class="now-text">An uplift modeling project using public Criteo data to estimate how seeing an ad changes the likelihood of a visit.</p>
+    <a href="{{ '/projects/' | relative_url }}">Explore the project →</a>
   </aside>
-</section>
-
-{% assign life = site.data.outside_of_work %}
-<section class="home-life" id="outside-of-work" aria-labelledby="outside-of-work-title">
-  <h2 class="section-title" id="outside-of-work-title">Outside of Work</h2>
-  <p>I make short videos for Chinese speakers learning German, using stories about everyday life and culture in Germany.</p>
-  {% if life.channels.size > 0 %}
-  <ul class="life-channels" aria-label="German learning videos">
-    {% for channel in life.channels %}
-    <li><a href="{{ channel.url | escape }}">{{ channel.name | escape }}</a></li>
-    {% endfor %}
-  </ul>
-  {% endif %}
-  {% if life.photos.size > 0 %}
-  <h3>Photos</h3>
-  <div class="life-photos">
-    {% for photo in life.photos %}
-    <figure>
-      <img src="{{ photo.path | relative_url | escape }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
-      {% if photo.caption %}<figcaption>{{ photo.caption | escape }}</figcaption>{% endif %}
-    </figure>
-    {% endfor %}
-  </div>
-  {% endif %}
 </section>
 
 <section class="filterbar" aria-label="Filter entries">
@@ -74,4 +50,28 @@ title: Xin Zheng
   <h2 class="section-title" id="projects-title">Projects</h2>
   {% include project-list.html limit=3 heading_tag="h3" %}
   <p><a class="more" href="{{ '/projects/' | relative_url }}">View projects</a></p>
+</section>
+
+{% assign life = site.data.outside_of_work %}
+<section class="home-life" id="outside-of-work" aria-labelledby="outside-of-work-title">
+  <h2 class="section-title" id="outside-of-work-title">Outside of Work</h2>
+  <p>I make short videos for Chinese speakers learning German, using stories about everyday life and culture in Germany.</p>
+  {% if life.channels.size > 0 %}
+  <ul class="life-channels" aria-label="German learning videos">
+    {% for channel in life.channels %}
+    <li><a href="{{ channel.url | escape }}">{{ channel.name | escape }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if life.photos.size > 0 %}
+  <h3>Photos</h3>
+  <div class="life-photos">
+    {% for photo in life.photos %}
+    <figure>
+      <img src="{{ photo.path | relative_url | escape }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+      {% if photo.caption %}<figcaption>{{ photo.caption | escape }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  {% endif %}
 </section>
