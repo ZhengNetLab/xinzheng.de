@@ -16,7 +16,7 @@ permalink: /writing/
   <button type="button" data-tab="Research" aria-pressed="false">Research</button>
 </nav>
 
-{% if site.posts.size > 0 %}
+{% if site.posts.size > 0 or site.data.publications.size > 0 %}
 <section class="rows" id="rows">
   {% for post in site.posts %}
   <a class="row" href="{{ post.url | relative_url }}" data-cat="{{ post.category }}">
@@ -24,6 +24,17 @@ permalink: /writing/
     <span class="row-cat">{{ post.category }}</span>
     <span class="row-body"><span class="row-title">{{ post.title }}</span><span class="row-text">{{ post.summary | default: post.excerpt | strip_html | truncatewords: 22 }}</span></span>
     <span class="arrow" aria-hidden="true">→</span>
+  </a>
+  {% endfor %}
+  {% for paper in site.data.publications %}
+  <a class="row" href="{{ paper.url | escape }}" data-cat="Research">
+    <span class="date"><time class="d" datetime="{{ paper.year }}">{{ paper.year }}</time></span>
+    <span class="row-cat">Research</span>
+    <span class="row-body">
+      <span class="row-title">{{ paper.title | escape }}</span>
+      <span class="row-text">{{ paper.authors | escape }}. {{ paper.venue | escape }}</span>
+    </span>
+    <span class="arrow" aria-hidden="true">↗</span>
   </a>
   {% endfor %}
 </section>

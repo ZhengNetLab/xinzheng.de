@@ -28,7 +28,7 @@ title: Xin Zheng
   </div>
 </section>
 
-{% if site.posts.size > 0 %}
+{% if site.posts.size > 0 or site.data.publications.size > 0 %}
 <section class="entries is-grid" id="entries">
   {% for post in site.posts %}
   <article class="entry" data-cat="{{ post.category }}">
@@ -38,6 +38,15 @@ title: Xin Zheng
     <p class="summary">{{ post.summary | default: post.excerpt | strip_html | truncatewords: 45 }}</p>
     <p class="entry-date"><span class="wd">{{ post.date | date: "%A" }}</span>{% include date.html date=post.date %}</p>
     <a class="more" href="{{ post.url | relative_url }}">Read →</a>
+  </article>
+  {% endfor %}
+  {% for paper in site.data.publications %}
+  <article class="entry" data-cat="Research">
+    <p class="label">Research</p>
+    <h2><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h2>
+    <p class="summary">{{ paper.authors | escape }}. {{ paper.venue | escape }}</p>
+    <p class="entry-date"><time class="d" datetime="{{ paper.year }}">{{ paper.year }}</time></p>
+    <a class="more" href="{{ paper.url | escape }}">View publication ↗</a>
   </article>
   {% endfor %}
 </section>

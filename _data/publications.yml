@@ -1,9 +1,13 @@
-# Your publications. Each entry shows up on the About page.
-# Remove the "#" in front of the lines below and fill them in.
-# The section stays hidden while this list is empty.
+# Published papers, newest first. Displayed in Research and on the About page.
 
-# - year: 2021
-#   title: "Paper title"
-#   venue: "Journal name"
-#   url: "https://doi.org/..."
-#   authors: "Xin Zheng, Coauthor Name"
+- year: 2020
+  title: "Quantile treatment effects and bootstrap inference under covariate-adaptive randomization"
+  authors: "Yichong Zhang and Xin Zheng"
+  venue: "Quantitative Economics 11(3), 957–982"
+  url: "https://onlinelibrary.wiley.com/doi/full/10.3982/QE1323"
+
+- year: 2017
+  title: "A martingale-difference-divergence-based test for specification"
+  authors: "Liangjun Su and Xin Zheng"
+  venue: "Economics Letters 156, 162–167"
+  url: "https://www.sciencedirect.com/science/article/abs/pii/S0165176517301805"
