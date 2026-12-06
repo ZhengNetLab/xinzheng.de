@@ -18,9 +18,9 @@ title: Xin Zheng
 
 <section class="filterbar" aria-label="Filter entries">
   <div class="checks">
-    <label><input type="checkbox" value="Selected" checked> Selected</label>
     <label><input type="checkbox" value="Notebook" checked> Notebook</label>
     <label><input type="checkbox" value="Research" checked> Research</label>
+    <label><input type="checkbox" value="Publications" checked> Publications</label>
   </div>
   <div class="views">
     <button type="button" data-view="grid" aria-label="Grid view" aria-pressed="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect width="4" height="4"/><rect x="5" width="4" height="4"/><rect x="10" width="4" height="4"/><rect y="5" width="4" height="4"/><rect x="5" y="5" width="4" height="4"/><rect x="10" y="5" width="4" height="4"/></svg></button>
@@ -41,8 +41,8 @@ title: Xin Zheng
   </article>
   {% endfor %}
   {% for paper in site.data.publications %}
-  <article class="entry" data-cat="Research">
-    <p class="label">Research</p>
+  <article class="entry" data-cat="Publications">
+    <p class="label">Publications</p>
     <h2><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h2>
     <p class="summary">{{ paper.authors | escape }}. {{ paper.venue | escape }}</p>
     <p class="entry-date"><time class="d" datetime="{{ paper.year }}">{{ paper.year }}</time></p>

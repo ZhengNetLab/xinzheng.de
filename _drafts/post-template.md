@@ -1,6 +1,6 @@
 ---
 title: "Title of the entry"
-category: Notebook        # Selected, Notebook or Research
+category: Notebook        # Notebook or Research
 meta: "Field notes, 5 min"
 summary: "One or two sentences shown on the home page and in the Writing list."
 ---
