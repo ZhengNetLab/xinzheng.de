@@ -6,7 +6,7 @@ permalink: /writing/
 ---
 <div class="page-head">
   <h1 class="page-title">Writing</h1>
-  <p class="page-intro">Case studies, work in progress, and research notes on AI-assisted data science and causal inference.</p>
+  <p class="page-intro">Case studies and notes on AI-assisted data science, alongside published papers in econometrics.</p>
 </div>
 
 <nav class="tabs" aria-label="Categories">
@@ -14,6 +14,7 @@ permalink: /writing/
   <button type="button" data-tab="Selected" aria-pressed="false">Selected</button>
   <button type="button" data-tab="Notebook" aria-pressed="false">Notebook</button>
   <button type="button" data-tab="Research" aria-pressed="false">Research</button>
+  <button type="button" data-tab="Publications" aria-pressed="false">Publications</button>
 </nav>
 
 {% if site.posts.size > 0 or site.data.publications.size > 0 %}
@@ -27,9 +28,9 @@ permalink: /writing/
   </a>
   {% endfor %}
   {% for paper in site.data.publications %}
-  <a class="row" href="{{ paper.url | escape }}" data-cat="Research">
+  <a class="row" href="{{ paper.url | escape }}" data-cat="Publications">
     <span class="date"><time class="d" datetime="{{ paper.year }}">{{ paper.year }}</time></span>
-    <span class="row-cat">Research</span>
+    <span class="row-cat">Publications</span>
     <span class="row-body">
       <span class="row-title">{{ paper.title | escape }}</span>
       <span class="row-text">{{ paper.authors | escape }}. {{ paper.venue | escape }}</span>

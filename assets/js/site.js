@@ -45,7 +45,7 @@
     };
     tabs.forEach(b => b.addEventListener('click', () => pick(b.dataset.tab)));
     const fromHash = decodeURIComponent(location.hash.slice(1));
-    pick(['Selected', 'Notebook', 'Research'].includes(fromHash) ? fromHash : 'All');
+    pick(tabs.some(b => b.dataset.tab === fromHash) ? fromHash : 'All');
   }
 
   // About: English / Deutsch
