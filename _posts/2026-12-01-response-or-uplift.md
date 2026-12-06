@@ -2,7 +2,8 @@
 title: "Response or Uplift? Testing How Reliably LLMs Translate a Marketing Question"
 series: "Human–AI Collaboration in an Uplift Project"
 part: "1.1 — From business question to analytical question"
-date: 2026-12
+category: Research
+summary: "Three language models tackle the same ad-targeting question. A randomized test changes how they frame it."
 lang: en
 ---
 
