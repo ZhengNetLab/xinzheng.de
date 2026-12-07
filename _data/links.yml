@@ -1,28 +1,16 @@
 - category: People
   links:
-    - title: Julia Silge
-      url: https://juliasilge.com/
-      description: Articles on data analysis and machine learning with R.
-    - title: Simon Willison
-      url: https://simonwillison.net/
-      description: A developer’s weblog on language models, open source, and tools for working with data.
+    - title: Zhijing Jin
+      url: https://zhijing-jin.com/
+      description: LLM, Causal Inference, and Responsible AI.
+    - title: Bin Yu
+      url: https://people.eecs.berkeley.edu/~binyu/
+      description: Professor of Statistics and EECS at UC Berkeley, focusing on statistical learning and AI
+    - title: James Zou
+      url: https://jameszou.com/
+      description: Professor of Biomedical Data Science at Stanford University, focusing on AI in healthcare and causal inference.
 - category: Research
   links:
-    - title: "Causal Inference: The Remix"
-      url: https://mixtape.scunning.com/
-      description: Scott Cunningham’s online textbook on causal methods for the social sciences.
-- category: Data Science & AI
-  links:
-    - title: scikit-learn
-      url: https://scikit-learn.org/stable/
-      description: A guide to machine learning in Python with documentation and worked examples.
-- category: Tools & Resources
-  links:
-    - title: Quarto
-      url: https://quarto.org/
-      description: An open-source publishing tool for reproducible reports, articles, and websites.
-- category: Beyond Work
-  links:
-    - title: Easy German
-      url: https://www.easygerman.org/
-      description: Street interviews and videos for learning everyday German.
+    - title: Veridical Data Science
+      url: https://vdsbook.com/
+      description: A book on causal inference and data science by Bin Yu and Ji Zhu.
