@@ -68,7 +68,16 @@ title: Xin Zheng
   {% if life.channels.size > 0 %}
   <ul class="life-channels" aria-label="German learning videos">
     {% for channel in life.channels %}
-    <li><a href="{{ channel.url | escape }}">{{ channel.name | escape }}</a></li>
+    <li>
+      <a class="life-channel" href="{{ channel.url | escape }}">
+        <span class="life-channel-icon" aria-hidden="true"></span>
+        <span class="life-channel-info">
+          <strong>{{ channel.name | escape }}</strong>
+          {% if channel.account_id %}<span class="life-channel-id">ID {{ channel.account_id | escape }}</span>{% endif %}
+        </span>
+        <span class="life-channel-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
     {% endfor %}
   </ul>
   {% endif %}

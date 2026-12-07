@@ -1,5 +1,8 @@
-# Channel entries use name and url.
-channels: []
+# Channel entries use name, url, and an optional account ID.
+channels:
+  - name: Douyin
+    url: 'https://www.douyin.com/user/MS4wLjABAAAAENVle7MKAZ3w3aCY12wFmRncB5Zstd7YDKQ897FyXUs'
+    account_id: '85855254450'
 
 # Photo entries use path, alt, and an optional caption.
 photos: []
