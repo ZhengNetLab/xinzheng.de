@@ -180,6 +180,8 @@ img{max-width:100%;height:auto}
   .navs{padding-top:6px}
   .nav{gap:4px 18px;font-size:16px}
   .cta{margin-top:6px;font-size:12px}
+  .link-rows .row-cat{width:100%}
+  .link-rows .row-body{flex-basis:0}
   .contact div{border-right:0;border-bottom:1px solid var(--ink)}
   .contact div:last-child{border-bottom:0}
 }

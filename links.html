@@ -1,0 +1,33 @@
+---
+layout: default
+nav: links
+title: Links
+permalink: /links/
+---
+<div class="page-head">
+  <h1 class="page-title">Links</h1>
+  <p class="page-intro">Personal sites and resources on research, data science, and learning German.</p>
+</div>
+
+<nav class="tabs" aria-label="Categories">
+  <button type="button" data-tab="All" aria-pressed="true">All</button>
+  {% for group in site.data.links %}
+  <button type="button" data-tab="{{ group.category | escape }}" aria-pressed="false">{{ group.category | escape }}</button>
+  {% endfor %}
+</nav>
+
+<section class="rows link-rows" id="rows">
+  {% for group in site.data.links %}
+  {% for link in group.links %}
+  <a class="row" href="{{ link.url | escape }}" data-cat="{{ group.category | escape }}">
+    <span class="row-cat">{{ group.category | escape }}</span>
+    <span class="row-body">
+      <span class="row-title">{{ link.title | escape }}</span>
+      <span class="row-text">{{ link.description | escape }}</span>
+    </span>
+    <span class="arrow" role="img" aria-label="External link">↗</span>
+  </a>
+  {% endfor %}
+  {% endfor %}
+</section>
+<p class="empty" hidden>Nothing in this category yet.</p>

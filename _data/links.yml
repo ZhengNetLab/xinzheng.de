@@ -1,0 +1,28 @@
+- category: People
+  links:
+    - title: Julia Silge
+      url: https://juliasilge.com/
+      description: Articles on data analysis and machine learning with R.
+    - title: Simon Willison
+      url: https://simonwillison.net/
+      description: A developer’s weblog on language models, open source, and tools for working with data.
+- category: Research
+  links:
+    - title: "Causal Inference: The Remix"
+      url: https://mixtape.scunning.com/
+      description: Scott Cunningham’s online textbook on causal methods for the social sciences.
+- category: Data Science & AI
+  links:
+    - title: scikit-learn
+      url: https://scikit-learn.org/stable/
+      description: A guide to machine learning in Python with documentation and worked examples.
+- category: Tools & Resources
+  links:
+    - title: Quarto
+      url: https://quarto.org/
+      description: An open-source publishing tool for reproducible reports, articles, and websites.
+- category: Beyond Work
+  links:
+    - title: Easy German
+      url: https://www.easygerman.org/
+      description: Street interviews and videos for learning everyday German.

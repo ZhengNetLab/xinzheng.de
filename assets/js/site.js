@@ -28,7 +28,7 @@
     apply();
   }
 
-  // Writing: category tabs
+  // Writing and Links: category tabs
   const rows = document.getElementById('rows');
   if (rows) {
     const empty = rows.nextElementSibling;
