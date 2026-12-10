@@ -24,7 +24,7 @@ img{max-width:100%;height:auto}
 .nav{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline}
 .nav a{text-decoration:none}
 .nav .name{font-weight:500}
-.nav a.active{letter-spacing:.32em}
+.nav a.active:not(.name){letter-spacing:.32em}
 .cta{background:var(--red);color:#fff;font-weight:800;font-size:14px;text-transform:uppercase;padding:6px 10px;text-decoration:none;margin-top:12px;flex:none}
 .cta:hover{background:var(--ink);color:#fff}
 

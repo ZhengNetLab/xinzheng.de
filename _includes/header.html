@@ -4,8 +4,7 @@
   </a>
   <div class="navs">
     <nav class="nav">
-      <a class="name" href="{{ '/' | relative_url }}">Xin Zheng</a>
-      <a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} class="active" aria-current="page"{% endif %}>Home</a>
+      <a class="name" href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} aria-current="page"{% endif %}>Xin Zheng</a>
       <a href="{{ '/writing/' | relative_url }}"{% if page.nav == 'writing' %} class="active" aria-current="page"{% endif %}>Writing</a>
       <a href="{{ '/projects/' | relative_url }}"{% if page.nav == 'projects' %} class="active" aria-current="page"{% endif %}>Projects</a>
       <a href="{{ '/links/' | relative_url }}"{% if page.nav == 'links' %} class="active" aria-current="page"{% endif %}>Links</a>
