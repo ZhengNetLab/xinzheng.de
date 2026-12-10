@@ -156,6 +156,7 @@ img{max-width:100%;height:auto}
 .contact div:last-child{border-right:0}
 .contact .k{color:var(--ink)}
 .contact .v{font-size:22px}
+.contact-links{display:flex;flex-wrap:wrap;gap:6px 24px}
 
 /* Legal */
 .legal{max-width:760px}
