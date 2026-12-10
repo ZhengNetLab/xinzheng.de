@@ -24,7 +24,10 @@ img{max-width:100%;height:auto}
 .nav{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline}
 .nav a{text-decoration:none}
 .nav .name{font-weight:500}
-.nav a.active:not(.name){letter-spacing:.32em}
+.nav a:not(.name){color:var(--ink);letter-spacing:0;transition:letter-spacing .2s ease}
+.nav a:not(.name):is(.active,:focus-visible){letter-spacing:.25em}
+@media (hover:hover){.nav a:not(.name):hover{letter-spacing:.25em}}
+@media (prefers-reduced-motion:reduce){.nav a:not(.name){transition:none}}
 .cta{background:var(--red);color:#fff;font-weight:800;font-size:14px;text-transform:uppercase;padding:6px 10px;text-decoration:none;margin-top:12px;flex:none}
 .cta:hover{background:var(--ink);color:#fff}
 

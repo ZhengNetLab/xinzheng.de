@@ -13,15 +13,15 @@ permalink: /about/
   <h1 class="page-title">About</h1>
   <section class="two">
     <div class="bio">
-      <p class="lead">I am an econometrician in Munich exploring how AI changes the practice of data science.</p>
-      <p>I received my PhD in econometrics in 2020, focused on causal inference and network data. I then spent three years as a postdoc at a university in China in the same field.</p>
-      <p>My current work looks at how AI can help frame questions, write analysis code, and interpret results. I use causal inference and reproducible case studies to check whether the evidence supports the conclusions.</p>
+      <p class="lead">I am a data scientist in Munich with a PhD in Economics and three years of postdoctoral research experience in causal inference and econometrics.</p>
+      <p>I earned my PhD at Singapore Management University in 2020. At Sun Yat-sen University, I studied statistical methods for network data and taught applied and theoretical econometrics.</p>
+      <p>My recent projects include an uplift modeling study that uses experimental data to evaluate ad targeting and an experiment on how reliably large language models translate a marketing question into an analytical problem.</p>
     </div>
     <aside class="facts">
-      <div><p class="k">PhD</p><p class="v">Econometrics, 2020</p></div>
-      <div><p class="k">Postdoc</p><p class="v">2020 to 2023, university in China</p></div>
-      <div><p class="k">Focus</p><p class="v">Causal inference, network data, AI-assisted analysis</p></div>
-      <div><p class="k">Tools</p><p class="v">Python, R, Stata</p></div>
+      <div><p class="k">PhD</p><p class="v">Economics, Singapore Management University, 2020</p></div>
+      <div><p class="k">Postdoc</p><p class="v">Sun Yat-sen University, 2020 to 2023</p></div>
+      <div><p class="k">Focus</p><p class="v">Causal inference, experimentation, machine learning</p></div>
+      <div><p class="k">Programming</p><p class="v">Python, SQL, R, Stata, MATLAB</p></div>
     </aside>
   </section>
 </div>
@@ -30,15 +30,15 @@ permalink: /about/
   <h1 class="page-title">Über mich</h1>
   <section class="two">
     <div class="bio">
-      <p class="lead">Ich bin Ökonometrikerin in München und beschäftige mich damit, wie KI die Praxis der Datenanalyse verändert.</p>
-      <p>Promoviert habe ich 2020 in Ökonometrie, mit Schwerpunkt auf kausaler Inferenz und Netzwerkdaten. Danach folgten drei Jahre als Postdoc an einer Universität in China, in derselben Forschungsrichtung.</p>
-      <p>Ich untersuche, wie KI dabei helfen kann, Fragestellungen zu formulieren, Analysecode zu schreiben und Ergebnisse zu interpretieren. Mit Methoden der kausalen Inferenz und reproduzierbaren Fallstudien prüfe ich, ob die Daten die Schlussfolgerungen stützen.</p>
+      <p class="lead">Ich arbeite in München im Bereich Data Science. Ich habe in Volkswirtschaftslehre promoviert und drei Jahre als Postdoc zu Kausalinferenz und Ökonometrie geforscht.</p>
+      <p>2020 habe ich an der Singapore Management University promoviert. An der Sun Yat-sen University habe ich statistische Methoden für Netzwerkdaten untersucht und angewandte und theoretische Ökonometrie unterrichtet.</p>
+      <p>In einem aktuellen Projekt nutze ich experimentelle Daten und Uplift-Modelle, um Strategien für die gezielte Ausspielung von Werbung zu bewerten. In einem weiteren Experiment untersuche ich, wie zuverlässig große Sprachmodelle eine Marketingfrage in eine konkrete Analyseaufgabe übersetzen.</p>
     </div>
     <aside class="facts">
-      <div><p class="k">Promotion</p><p class="v">Ökonometrie, 2020</p></div>
-      <div><p class="k">Postdoc</p><p class="v">2020 bis 2023, Universität in China</p></div>
-      <div><p class="k">Schwerpunkte</p><p class="v">Kausale Inferenz, Netzwerkdaten, KI-gestützte Analysen</p></div>
-      <div><p class="k">Werkzeuge</p><p class="v">Python, R, Stata</p></div>
+      <div><p class="k">Promotion</p><p class="v">Volkswirtschaftslehre, Singapore Management University, 2020</p></div>
+      <div><p class="k">Postdoc</p><p class="v">Sun Yat-sen University, 2020 bis 2023</p></div>
+      <div><p class="k">Schwerpunkte</p><p class="v">Kausalinferenz, Experimente, maschinelles Lernen</p></div>
+      <div><p class="k">Programmierung</p><p class="v">Python, SQL, R, Stata, MATLAB</p></div>
     </aside>
   </section>
 </div>
@@ -63,5 +63,16 @@ permalink: /about/
 <section class="contact" id="contact">
   <div><p class="k">Email</p><p class="v">{% if site.email != "" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% else %}Coming soon{% endif %}</p></div>
   {% if site.cv_pdf != "" %}<div><p class="k">CV</p><p class="v"><a href="{{ site.cv_pdf | relative_url }}">Download (PDF)</a></p></div>{% endif %}
-  {% if site.linkedin != "" or site.scholar != "" or site.orcid != "" %}<div><p class="k">Elsewhere</p><p class="v">{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a> {% endif %}{% if site.scholar != "" %}<a href="{{ site.scholar }}">Scholar</a> {% endif %}{% if site.orcid != "" %}<a href="{{ site.orcid }}">ORCID</a>{% endif %}</p></div>{% endif %}
+  {% assign github_url = site.github.owner_url | default: site.github | default: "" %}
+  {% if site.linkedin != "" or github_url != "" or site.scholar != "" or site.orcid != "" %}
+  <div>
+    <p class="k">Elsewhere</p>
+    <p class="v">
+      {% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
+      {% if github_url != "" %}<a href="{{ github_url }}">GitHub</a>{% endif %}
+      {% if site.scholar != "" %}<a href="{{ site.scholar }}">Scholar</a>{% endif %}
+      {% if site.orcid != "" %}<a href="{{ site.orcid }}">ORCID</a>{% endif %}
+    </p>
+  </div>
+  {% endif %}
 </section>
