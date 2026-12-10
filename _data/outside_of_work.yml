@@ -3,6 +3,9 @@ channels:
   - name: Douyin
     url: 'https://www.douyin.com/user/MS4wLjABAAAAENVle7MKAZ3w3aCY12wFmRncB5Zstd7YDKQ897FyXUs'
     account_id: 'OttoDeutsch'
+  - name: YouTube
+    url: 'https://www.youtube.com/@GermanStoriesWithOtto'
+    account_id: 'GermanStoriesWithOtto'
 
 # Photo entries use path, alt, and an optional caption.
 photos: []
