@@ -74,7 +74,6 @@ img{max-width:100%;height:auto}
 .meta{margin:0 0 0 24px;font-size:14px}
 .summary{margin:4px 0 0}
 .entry-date{margin:6px 0 0}
-.wd{display:block;font-size:15px}
 .date{white-space:nowrap;line-height:1}
 .date .d{font-weight:200}
 .date .m{font-weight:800}
@@ -87,7 +86,7 @@ img{max-width:100%;height:auto}
 .entries.is-list .entry h2{font-size:26px;flex:1 1 360px;order:2}
 .entries.is-list .label{width:96px;order:1}
 .entries.is-list .entry-date{order:0;margin:0;width:150px}
-.entries.is-list .entry-date .wd,.entries.is-list .summary,.entries.is-list .meta,.entries.is-list .more{display:none}
+.entries.is-list .summary,.entries.is-list .meta,.entries.is-list .more{display:none}
 .entries.is-list .entry-date .d,.entries.is-list .entry-date .m{font-size:32px}
 .empty{margin:40px 0 0;font-size:20px}
 
@@ -120,7 +119,7 @@ img{max-width:100%;height:auto}
 .post-title{margin:8px 0 0;font-size:clamp(36px,5vw,56px);line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
 .post .meta{margin-top:12px}
 .post-date{margin:20px 0 0}
-.post-date .d,.post-date .m{font-size:52px}
+.post-date .m{font-size:52px}
 .prose{margin-top:40px;font-size:19px;line-height:1.6}
 .prose h2{font-size:28px;line-height:1.15;font-weight:800;margin:48px 0 12px}
 .prose h3{font-size:21px;font-weight:800;margin:32px 0 8px}

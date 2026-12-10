@@ -5,6 +5,8 @@ part: "1.1 — From business question to analytical question"
 category: Research
 summary: "Three language models tackle the same ad-targeting question. A randomized test changes how they frame it."
 lang: en
+experiment_start_date: "2026-12-05"
+experiment_end_date: "2026-12-06"
 ---
 
 # Response or Uplift? Testing How Reliably LLMs Translate a Marketing Question
@@ -69,7 +71,7 @@ The common thread: models produce a fluent answer to an under-specified question
 
 P1 deliberately avoids the words *uplift*, *incremental* and *causal*. It describes the situation this project was actually in.
 
-**Models and settings:** `gpt-6.2-astra` (OpenAI), `gemini-4-carbon` (Google), `deepseek-v4-pro` (DeepSeek). Each model answered each prompt 10 times through the API on 5–6 December 2026: a fresh request every time, default temperature, no system prompt, no web search or tools. The API returned the requested model ID for every call.
+**Models and settings:** `gpt-6.2-astra` (OpenAI), `gemini-4-carbon` (Google), `deepseek-v4-pro` (DeepSeek). Each model answered each prompt 10 times through the API in {{ page.experiment_start_date | date: "%B %Y" }}: a fresh request every time, default temperature, no system prompt, no web search or tools. The API returned the requested model ID for every call.
 
 **Coding.** Each answer got one main label, defined before any answer was read:
 

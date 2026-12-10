@@ -6,7 +6,7 @@ nav: writing
   <p class="label">{{ page.category }}</p>
   <h1 class="post-title">{{ page.title }}</h1>
   {% if page.meta %}<p class="meta">{{ page.meta }}</p>{% endif %}
-  <p class="post-date"><span class="wd">{{ page.date | date: "%A" }}</span>{% include date.html date=page.date %}</p>
+  <p class="post-date">{% include date.html date=page.date %}</p>
   <div class="prose">
     {{ content }}
   </div>

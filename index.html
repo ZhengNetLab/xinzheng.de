@@ -36,7 +36,7 @@ title: Xin Zheng
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
     {% if post.meta %}<p class="meta">{{ post.meta }}</p>{% endif %}
     <p class="summary">{{ post.summary | default: post.excerpt | strip_html | truncatewords: 45 }}</p>
-    <p class="entry-date"><span class="wd">{{ post.date | date: "%A" }}</span>{% include date.html date=post.date %}</p>
+    <p class="entry-date">{% include date.html date=post.date %}</p>
     <a class="more" href="{{ post.url | relative_url }}">Read →</a>
   </article>
   {% endfor %}
