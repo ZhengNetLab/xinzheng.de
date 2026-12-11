@@ -16,7 +16,7 @@ lang: de
 
 Xin Zheng  
 3 Leutkircher Straße, 80939 München  
-E-Mail: xinecon@gmail.com
+E-Mail: {{ site.email }}
 
 ## 2. Hosting durch GitHub Pages
 

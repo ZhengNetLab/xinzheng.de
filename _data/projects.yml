@@ -1,14 +1,14 @@
 # Add projects in display order. Each entry has title, summary, and github (a full repository URL).
 # The first three entries also appear on the home page.
-- title: uplift-modeling
-  summary: Use the Criteo uplift dataset to identify who is more likely to visit because they saw an ad.
+- title: Uplift Modeling for Targeted Marketing Campaigns
+  summary: Compare uplift and response models for ad targeting under budget constraints using experimental data from Criteo.
   github: https://github.com/ZhengNetLab/uplift-modeling
   image:
     path: /assets/projects/uplift-budget-curve.png
     alt: Budget curves showing how many incremental visits each model captures as more users are targeted.
     width: 737
     height: 563
-    caption: On the Criteo test set, targeting the top 10% with the S-learner captures 77% of incremental visits, compared with 66% for a response model.
+    caption: On the Criteo test set, targeting the top 10% with the S-learner captures 77% of estimated incremental visits, compared with 66% for the response model at the same reach.
 - title: Sprechprobe
   summary: Practice spoken German through scripted audio dialogues, with reviews scheduled according to your personal memory curve.
   github: https://github.com/ZhengNetLab/Sprechprobe

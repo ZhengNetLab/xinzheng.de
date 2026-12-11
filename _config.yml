@@ -1,13 +1,14 @@
 title: Xin Zheng
-description: An econometrician's open notebook on data science in the age of AI, with case studies in causal inference and reproducible analysis.
+description: Munich-based data scientist working on causal inference, experimentation, and machine learning, with projects in ad targeting and AI-assisted analysis.
 url: https://xinzheng.de
 lang: en
-email: "xinecon@gmail.com"          # z. B. hallo@xinzheng.de
-linkedin: "https://www.linkedin.com/in/xin-zheng-a2aa523b6"
+email: "xinzhengds@gmail.com"
+linkedin: "https://www.linkedin.com/in/xinzhengds/"
 github: "https://github.com/ZhengNetLab"
+youtube: "https://www.youtube.com/@xinzhengds"
 scholar: ""
 orcid: ""
-cv_pdf: ""          # z. B. /assets/cv.pdf (Datei in assets/ hochladen)
+cv_pdf: "/assets/cv.pdf"          # z. B. /assets/cv.pdf (Datei in assets/ hochladen)
 
 markdown: kramdown
 permalink: /writing/:year/:month/:title/

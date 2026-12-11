@@ -69,7 +69,7 @@ These two examples have led me to think about attention as a dynamic process rat
 
 A simplified representation might look something like this:
 
-![alt text](image.png)
+![Conceptual attention curve over time, with peaks at the hook, novelty or music, and emotion.]({{ '/assets/posts/attention-beats.png' | relative_url }})
 
 This is not a measured attention curve, but a conceptual illustration of how I think about the viewing experience.
 

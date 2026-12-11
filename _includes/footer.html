@@ -2,12 +2,13 @@
   <div class="wrap footer-grid">
     <div>
       <p class="f-name">Xin Zheng</p>
-      <p class="f-sub">Data judgment in the age of AI. Munich.</p>
+      <p class="f-sub">Data Scientist in Munich. Causal inference and experimentation.</p>
     </div>
     <div>
       {% if site.email != "" %}<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
       {% if site.linkedin != "" %}<p><a href="{{ site.linkedin }}">LinkedIn</a></p>{% endif %}
       {% if site.github != "" %}<p><a href="{{ site.github }}">GitHub</a></p>{% endif %}
+      {% if site.youtube and site.youtube != "" %}<p><a href="{{ site.youtube }}">YouTube</a></p>{% endif %}
     </div>
     <div>
       <p><a href="{{ '/impressum/' | relative_url }}">Impressum</a></p>

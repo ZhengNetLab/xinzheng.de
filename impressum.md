@@ -19,7 +19,7 @@ Deutschland
 
 ## Kontakt
 
-E-Mail: xinecon@gmail.com
+E-Mail: {{ site.email }}
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
