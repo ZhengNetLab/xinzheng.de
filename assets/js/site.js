@@ -28,7 +28,7 @@
     apply();
   }
 
-  // Writing and Links: category tabs
+  // Writing and Knowledge Base: category and topic filters
   const rows = document.getElementById('rows');
   if (rows) {
     const empty = rows.nextElementSibling;
@@ -36,7 +36,8 @@
     const pick = t => {
       let shown = 0;
       qsa('.row', rows).forEach(r => {
-        const ok = t === 'All' || r.dataset.cat === t;
+        const matchesTopic = r.dataset.topics?.split(' ').includes(t);
+        const ok = t === 'All' || r.dataset.cat === t || matchesTopic;
         r.hidden = !ok;
         if (ok) shown++;
       });

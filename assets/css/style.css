@@ -121,6 +121,38 @@ img{max-width:100%;height:auto}
 .tabs{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:32px}
 .tabs button,.lang-switch button{font:inherit;font-size:17px;background:none;border:0;padding:8px 0;cursor:pointer;color:var(--ink)}
 .tabs button[aria-pressed=true],.lang-switch button[aria-pressed=true]{font-weight:800;text-decoration:underline;text-underline-offset:5px}
+.knowledge-topics {
+  gap: 8px;
+}
+.knowledge-topics button {
+  border: 1px solid var(--ink);
+  padding: 6px 12px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.knowledge-topics button:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+.knowledge-topics button[aria-pressed=true] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 500;
+  text-decoration: none;
+}
+@media (max-width: 420px) {
+  .knowledge-head .page-title {
+    font-size: clamp(34px, 10vw, 44px);
+  }
+  .knowledge-topics {
+    margin-top: 24px;
+  }
+  .knowledge-topics button {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+}
 .rows{margin-top:12px;border-top:3px solid var(--ink)}
 .row{display:flex;flex-wrap:wrap;gap:6px 32px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--ink);text-decoration:none}
 .row .date{width:160px}

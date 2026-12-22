@@ -1,16 +1,34 @@
-- category: People
-  links:
-    - title: Zhijing Jin
-      url: https://zhijing-jin.com/
-      description: LLM, Causal Inference, and Responsible AI.
-    - title: Bin Yu
-      url: https://people.eecs.berkeley.edu/~binyu/
-      description: Professor of Statistics and EECS at UC Berkeley, focusing on statistical learning and AI
-    - title: James Zou
-      url: https://jameszou.com/
-      description: Professor of Biomedical Data Science at Stanford University, focusing on AI in healthcare and causal inference.
-- category: Research
-  links:
-    - title: Veridical Data Science
-      url: https://vdsbook.com/
-      description: A book on causal inference and data science by Bin Yu and Ji Zhu.
+topics:
+  - id: causal-inference
+    label: Causal Inference
+  - id: veridical-data-science
+    label: Veridical Data Science
+  - id: ai-and-data-science
+    label: AI & Data Science
+
+resources:
+  - title: Zhijing Jin
+    url: https://zhijing-jin.com/
+    type: Researcher
+    topics:
+      - causal-inference
+      - ai-and-data-science
+    description: Causal reasoning with language models and responsible AI.
+  - title: Bin Yu
+    url: https://binyu.stat.berkeley.edu/
+    type: Researcher
+    topics:
+      - veridical-data-science
+    description: Statistical learning and veridical data science, including the PCS framework.
+  - title: James Zou
+    url: https://www.james-zou.com/
+    type: Researcher
+    topics:
+      - ai-and-data-science
+    description: Reliable machine learning for biomedicine and health.
+  - title: Veridical Data Science
+    url: https://vdsbook.com/
+    type: Book
+    topics:
+      - veridical-data-science
+    description: Bin Yu and Rebecca L. Barter's open-access guide to responsible data analysis and decision making.

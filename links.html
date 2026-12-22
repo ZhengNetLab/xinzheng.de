@@ -1,33 +1,31 @@
 ---
 layout: default
 nav: links
-title: Links
+title: Knowledge Base
 permalink: /links/
 ---
-<div class="page-head">
-  <h1 class="page-title">Links</h1>
-  <p class="page-intro">Personal sites and resources on research, data science, and learning German.</p>
+<div class="page-head knowledge-head">
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="page-intro">Selected research resources on causal inference, veridical data science, and AI.</p>
 </div>
 
-<nav class="tabs" aria-label="Categories">
-  <button type="button" data-tab="All" aria-pressed="true">All</button>
-  {% for group in site.data.links %}
-  <button type="button" data-tab="{{ group.category | escape }}" aria-pressed="false">{{ group.category | escape }}</button>
+<nav class="tabs knowledge-topics" aria-label="Filter by research topic">
+  <button type="button" data-tab="All" aria-pressed="true" aria-controls="rows">All</button>
+  {% for topic in site.data.links.topics %}
+  <button type="button" data-tab="{{ topic.id | escape }}" aria-pressed="false" aria-controls="rows">{{ topic.label | escape }}</button>
   {% endfor %}
 </nav>
 
-<section class="rows link-rows" id="rows">
-  {% for group in site.data.links %}
-  {% for link in group.links %}
-  <a class="row" href="{{ link.url | escape }}" data-cat="{{ group.category | escape }}">
-    <span class="row-cat">{{ group.category | escape }}</span>
+<section class="rows link-rows" id="rows" aria-label="Research resources">
+  {% for resource in site.data.links.resources %}
+  <a class="row" href="{{ resource.url | escape }}" data-topics="{{ resource.topics | join: ' ' | escape }}">
+    <span class="row-cat">{{ resource.type | escape }}</span>
     <span class="row-body">
-      <span class="row-title">{{ link.title | escape }}</span>
-      <span class="row-text">{{ link.description | escape }}</span>
+      <span class="row-title">{{ resource.title | escape }}</span>
+      <span class="row-text">{{ resource.description | escape }}</span>
     </span>
-    <span class="arrow" role="img" aria-label="External link">↗</span>
+    <span class="arrow" aria-hidden="true">↗</span>
   </a>
   {% endfor %}
-  {% endfor %}
 </section>
-<p class="empty" hidden>Nothing in this category yet.</p>
+<p class="empty" hidden>No resources in this topic yet.</p>
