@@ -54,21 +54,6 @@ img{max-width:100%;height:auto}
 .life-channel-info strong{display:block;font-weight:800}
 .life-channel-id{display:block;margin-top:3px;color:var(--grey);font-size:14px;font-variant-numeric:tabular-nums}
 .life-channel-arrow{flex:none;font-size:20px;line-height:1}
-.life-stats{margin-top:32px}
-.life-stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}
-.life-stats figure{margin:0}
-.life-stats figcaption{font-size:15px}
-.life-stats figcaption strong{display:block;margin-top:2px;font-size:clamp(32px,4vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
-.life-stats > div + p{margin:12px 0 0;color:var(--grey);font-size:14px}
-.growth{position:relative;margin-top:14px}
-.growth svg{display:block;width:100%;height:220px;touch-action:pan-y}
-.growth text{fill:var(--grey);font-size:13px;font-variant-numeric:tabular-nums}
-.growth .grid{stroke:#e2e2e2}
-.growth .line{fill:none;stroke:var(--red);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.growth .dot{fill:var(--red);stroke:var(--bg);stroke-width:2}
-.growth .cross{stroke:var(--ink)}
-.growth-tip{position:absolute;top:0;padding:5px 9px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.3;white-space:nowrap;pointer-events:none}
-.growth-tip strong{display:block;font-weight:800}
 .life-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
 .life-photos figure{margin:0}
 .life-photos img{display:block;width:100%}
@@ -224,7 +209,6 @@ img{max-width:100%;height:auto}
   body{font-size:17px}
   .hero,.two,.entries.is-grid{grid-template-columns:minmax(0,1fr)}
   .entries.is-grid{row-gap:48px}
-  .life-stats-grid{grid-template-columns:minmax(0,1fr)}
   .entry h2{font-size:28px}
   .site-header{gap:12px}
   .mark{width:48px;height:48px}
