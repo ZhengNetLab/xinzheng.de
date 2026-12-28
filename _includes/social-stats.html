@@ -1,0 +1,20 @@
+{%- comment -%} Hidden until _data/social_stats.json holds both numbers. Charts are drawn by site.js. {%- endcomment -%}
+{% assign history = site.data.social_stats.history %}
+{% assign latest = history | last %}
+{% assign followers = latest.followers | plus: 0 %}
+{% assign views = latest.views | plus: 0 %}
+{% if followers > 0 and views > 0 %}
+<div class="life-stats" id="life-stats" data-history="{{ history | jsonify | escape }}">
+  <div class="life-stats-grid">
+    <figure>
+      <figcaption>Total followers<strong>{% include number.html value=followers %}</strong></figcaption>
+      <div class="growth" data-metric="followers" data-label="Total followers"></div>
+    </figure>
+    <figure>
+      <figcaption>Total views<strong>{% include number.html value=views %}</strong></figcaption>
+      <div class="growth" data-metric="views" data-label="Total views"></div>
+    </figure>
+  </div>
+  <p>Across all platforms, updated <time datetime="{{ latest.date | date: '%Y-%m-%d' }}">{{ latest.date | date: "%-d %B %Y" }}</time></p>
+</div>
+{% endif %}

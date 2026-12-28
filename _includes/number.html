@@ -1,0 +1,10 @@
+{%- comment -%} Integer with thousands separators: 1234567 becomes 1,234,567. {%- endcomment -%}
+{%- assign rest = include.value | round -%}
+{%- assign out = "" -%}
+{%- for i in (1..6) -%}
+  {%- if rest < 1000 -%}{%- break -%}{%- endif -%}
+  {%- assign group = rest | modulo: 1000 | prepend: "000" | slice: -3, 3 -%}
+  {%- assign out = out | prepend: group | prepend: "," -%}
+  {%- assign rest = rest | divided_by: 1000 -%}
+{%- endfor -%}
+{{ rest }}{{ out }}
