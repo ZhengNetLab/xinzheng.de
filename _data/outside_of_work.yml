@@ -1,7 +1,7 @@
 # Channel entries use name, url, and an optional account ID.
 channels:
   - name: Xiaohongshu
-    url: 'https://r.rednote.com/m/43dQQ0fkVoK'
+    url: 'https://www.xiaohongshu.com/user/profile/69b3ac5300000000260004a8'
   - name: Instagram
     url: 'https://www.instagram.com/kindofgerman/'
     account_id: 'kindofgerman'
