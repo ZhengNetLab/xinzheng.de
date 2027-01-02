@@ -104,7 +104,7 @@ stars:
     group: g_ex
     label: "Yichong Zhang"
     kind: "Co-author"
-    note: "Co-author of the 2020 paper on quantile treatment effects."
+    note: "Member of my PhD committee."
   - id: bcs
     type: source
     group: g_ex
@@ -242,7 +242,7 @@ stars:
     group: g_et
     label: "Liangjun Su"
     kind: "Co-author"
-    note: "Co-author of the 2017 paper on specification testing."
+    note: "My PhD supervisor."
   - id: teach
     type: work
     group: g_et
