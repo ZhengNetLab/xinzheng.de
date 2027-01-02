@@ -4,6 +4,11 @@ Personal website of Xin Zheng. Jekyll, deployed with GitHub Pages from the `main
 
 - Settings: `_config.yml` (email, links, CV)
 - Publications: `_data/publications.yml`
+- Knowledge Base (`/links/`): a star atlas with the same entries as a plain list below it. Content
+  (galaxies, clusters, stars, lanes) is in `_data/atlas.yml`, positions are in `_data/atlas_layout.yml`;
+  both files explain their fields at the top. The atlas is drawn by `assets/js/atlas.js` and styled by
+  `assets/css/atlas.css`, loaded on that page only (front matter `css`, `js`; `bleed` lets the page use
+  the full width). It stores nothing on the visitor's device and loads nothing from other servers.
 - New post: add a file to `_posts/` named `YYYY-MM-DD-title.md` with front matter
   `title`, `category` (Notebook / Research), `meta`, `summary`.
 - Fonts are self-hosted in `assets/fonts/` (Inter Tight, SIL Open Font License).
