@@ -1,0 +1,25 @@
+{% comment %} The stars of one galaxy or cluster (include.group) as plain rows: questions first, as an opening. {% endcomment %}
+{% assign stars = site.data.atlas.stars | where: "group", include.group %}
+{% assign questions = stars | where: "type", "question" %}
+{% assign entries = stars | where_exp: "s", "s.type != 'question'" %}
+{% for q in questions %}
+<p class="kb-question">{{ q.label | escape }}</p>
+{% if q.note %}<p class="kb-lead">{{ q.note | escape }}</p>{% endif %}
+{% endfor %}
+{% if entries.size > 0 %}
+<div class="rows kb-rows">
+  {% for s in entries %}
+  {% assign lead = s.url | slice: 0 %}
+  {% if s.url %}<a class="row" href="{% if lead == '/' %}{{ s.url | relative_url }}{% else %}{{ s.url | escape }}{% endif %}">{% else %}<div class="row">{% endif %}
+    <span class="row-cat">{{ s.kind | escape }}</span>
+    <span class="row-body">
+      <span class="row-title">{{ s.title | default: s.label | escape }}</span>
+      {% if s.meta %}<span class="row-meta">{{ s.meta | escape }}</span>{% endif %}
+      {% if s.note %}<span class="row-text">{{ s.note | escape }}</span>{% endif %}
+    </span>
+    {% if s.url %}<span class="arrow" aria-hidden="true">{% if lead == '/' %}→{% else %}↗{% endif %}</span>
+  </a>{% else %}
+  </div>{% endif %}
+  {% endfor %}
+</div>
+{% endif %}

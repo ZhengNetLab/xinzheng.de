@@ -1,0 +1,532 @@
+# Knowledge Base star atlas: everything shown on /links/, on the map and in the list below it.
+#
+# groups  Galaxies, and the clusters inside them. A cluster names its galaxy under `parent`.
+# stars   One entry per star.
+#           type   question, person, source, concept or work (my own work). It sets the colour.
+#           group  the galaxy or cluster the star belongs to. Only the home star (id: home) has none.
+#           label  the name on the map. `short` replaces it where space is tight.
+#           title  the full title, for the details card and the list. Left out, the label is used.
+#           kind   the small caption, such as "Paper" or "My project".
+#           meta   a source line (authors, journal, year).
+#           note   one or two sentences.
+#           url    an optional link, with `link` as its text. Links to this site start with "/".
+# lanes   Pairs of star ids. A visitor charts a star by following a lane from a star already charted,
+#         so every star needs a chain of lanes that leads back to the home star.
+#
+# Positions are kept in atlas_layout.yml. A new star or group needs a place there too.
+
+groups:
+  - id: g_ci
+    name: "Causal Inference"
+  - id: g_net
+    name: "Networks & Risk"
+  - id: g_et
+    name: "Econometric Theory"
+  - id: g_ai
+    name: "AI & Data Science"
+  - id: g_vds
+    name: "Veridical Data Science"
+  - id: g_out
+    name: "Outside of Work"
+  - id: g_ex
+    name: "Experiments"
+    parent: g_ci
+  - id: g_u
+    name: "Uplift modeling"
+    parent: g_ci
+  - id: g_rs
+    name: "Risk spillovers"
+    parent: g_net
+  - id: g_cov
+    name: "Covariance estimation"
+    parent: g_net
+  - id: g_sp
+    name: "Specification testing"
+    parent: g_et
+  - id: g_pd
+    name: "Panel data"
+    parent: g_et
+  - id: g_hai
+    name: "Human–AI collaboration"
+    parent: g_ai
+
+stars:
+  - id: home
+    type: work
+    label: "Xin Zheng"
+    kind: "About me"
+    meta: "Data scientist in Munich. PhD in economics."
+    note: "I use experimental data and machine learning to measure the impact of interventions and inform business decisions. My recent projects focus on ad targeting and the reliability of AI-assisted analysis."
+    url: "/about/"
+    link: "About me"
+
+  # Causal Inference
+  - id: qc
+    type: question
+    group: g_ci
+    label: "Whose behavior does the intervention change?"
+    short: "Whose behavior changes?"
+    kind: "Question"
+    note: "A model can rank people by how likely they are to visit a website after seeing an ad. If the aim is to generate extra visits, the decision depends on whose behavior the ad is likely to change."
+
+  # Causal Inference / Experiments
+  - id: qte
+    type: work
+    group: g_ex
+    label: "Quantitative Economics, 2020"
+    short: "QE 2020 paper"
+    title: "Quantile treatment effects and bootstrap inference under covariate-adaptive randomization"
+    kind: "My paper"
+    meta: "Yichong Zhang and Xin Zheng. Quantitative Economics 11(3), 2020."
+    note: "Many randomized experiments balance treatment and control groups on characteristics such as age or sex. A standard bootstrap can then overstate the uncertainty in estimated effects on the median and other quantiles. A weighting method corrects this."
+    url: "https://onlinelibrary.wiley.com/doi/full/10.3982/QE1323"
+    link: "View publication"
+  - id: c_qte
+    type: concept
+    group: g_ex
+    label: "Quantile treatment effects"
+    kind: "Concept"
+    note: "How an intervention changes the median and other quantiles, not only the average. In a school experiment in Peru, encouraging students to take iron supplements raised grades at the lower end of the grade distribution, with no clear effect at the median or above."
+  - id: c_car
+    type: concept
+    group: g_ex
+    label: "Covariate-adaptive randomization"
+    kind: "Concept"
+    note: "Assigning treatment so that the groups are balanced on characteristics such as age or sex. Many randomized experiments do this, including some A/B tests."
+  - id: c_adj
+    type: concept
+    group: g_ex
+    label: "Covariate adjustment"
+    kind: "Concept"
+    note: "In the uplift project, the share of users assigned to the ad group varied across user groups. After adjusting for user characteristics, the estimated average effect on visit rates fell from 1.03 to 0.77 percentage points."
+  - id: yz
+    type: person
+    group: g_ex
+    label: "Yichong Zhang"
+    kind: "Co-author"
+    note: "Member of my PhD committee."
+  - id: bcs
+    type: source
+    group: g_ex
+    label: "Bugni, Canay & Shaikh"
+    title: "Inference under covariate-adaptive randomization"
+    kind: "Paper"
+    meta: "Bugni, Canay, Shaikh. Journal of the American Statistical Association 113(524), 2018."
+    note: "Shows that under covariate-adaptive randomization the usual two-sample t-test is conservative."
+    url: "https://econpapers.repec.org/RePEc:taf:jnlasa:v:113:y:2018:i:524:p:1784-1796"
+    link: "View the paper"
+
+  # Causal Inference / Uplift modeling
+  - id: q_up
+    type: question
+    group: g_u
+    label: "Who visits because they saw an ad?"
+    short: "Who visits because of the ad?"
+    kind: "Question"
+    note: "With a limited ad budget, the users worth paying for are the ones who visit because of the ad, not the ones who would have visited anyway."
+  - id: uplift
+    type: work
+    group: g_u
+    label: "Uplift modeling project"
+    title: "Uplift Modeling for Targeted Marketing Campaigns"
+    kind: "My project"
+    meta: "Python · LightGBM · EconML"
+    note: "Public Criteo data on nearly 14 million users, used to compare two ways of choosing whom to target with ads. With a budget for 10% of users, an uplift model (S-learner) captured 77% of the estimated incremental visits in held-out data, compared with 66% for a response model."
+    url: "https://github.com/ZhengNetLab/uplift-modeling"
+    link: "Open on GitHub"
+  - id: c_rvu
+    type: concept
+    group: g_u
+    label: "Response vs. uplift"
+    kind: "Concept"
+    note: "A response model asks who is most likely to visit. An uplift model asks who visits because of the ad. In the Criteo data the two overlap a lot, so the difference shows mostly at small budgets."
+  - id: c_qini
+    type: concept
+    group: g_u
+    label: "Qini curves"
+    kind: "Concept"
+    note: "Individual uplift is never observed, because each user is either treated or not. Judging an uplift model takes randomized data and methods built for it, such as Qini curves, not accuracy or AUC."
+  - id: meta
+    type: source
+    group: g_u
+    label: "Metalearners"
+    title: "Metalearners for estimating heterogeneous treatment effects using machine learning"
+    kind: "Paper"
+    meta: "Künzel, Sekhon, Bickel, Yu. PNAS 116(10), 2019."
+    note: "Describes the S-learner and the T-learner and proposes the X-learner: three ways to estimate how a treatment effect differs between individuals."
+    url: "https://www.pnas.org/doi/10.1073/pnas.1804597116"
+    link: "View the paper"
+  - id: criteo
+    type: source
+    group: g_u
+    label: "Criteo uplift benchmark"
+    title: "A Large Scale Benchmark for Individual Treatment Effect Prediction and Uplift Modeling"
+    kind: "Paper and dataset"
+    meta: "Diemert, Betlei, Renaudin, Amini, Gregoir, Rahier. arXiv:2111.10106."
+    note: "The paper behind the public Criteo dataset that the uplift project uses."
+    url: "https://arxiv.org/abs/2111.10106"
+    link: "View the paper"
+
+  # Networks & Risk
+  - id: qn
+    type: question
+    group: g_net
+    label: "How does risk spread through a network?"
+    short: "How does risk spread?"
+    kind: "Question"
+    note: "Stocks in a market are connected. I used daily returns of Chinese A-share stocks to study how volatility spreads between them."
+
+  # Networks & Risk / Risk spillovers
+  - id: q_hub
+    type: question
+    group: g_rs
+    label: "Do highly connected stocks spread more risk?"
+    short: "Do hubs spread more risk?"
+    kind: "Question"
+    note: "Whether highly connected stocks are a source of risk."
+  - id: wp_ng
+    type: work
+    group: g_rs
+    label: "Working paper on volatility spillovers"
+    short: "Spillovers paper"
+    kind: "Working paper"
+    note: "Daily returns of Chinese A-share stocks, used to study how volatility spreads between stocks, and whether highly connected stocks are a source of risk."
+  - id: c_vol
+    type: concept
+    group: g_rs
+    label: "Volatility spillovers"
+    kind: "Concept"
+    note: "How a rise in one stock’s volatility carries over to the stocks it is connected to."
+
+  # Networks & Risk / Covariance estimation
+  - id: wp_cov
+    type: work
+    group: g_cov
+    label: "Working paper on covariance estimation"
+    short: "Covariance paper"
+    kind: "Working paper"
+    note: "A covariance matrix estimator that uses network structure in the data. Under certain conditions, it converges faster than standard thresholding estimators."
+  - id: c_thr
+    type: concept
+    group: g_cov
+    label: "Thresholding"
+    kind: "Concept"
+    note: "Setting the small entries of an estimated covariance matrix to zero: a standard way to estimate a large covariance matrix in which most pairs of variables are unrelated."
+  - id: bl
+    type: source
+    group: g_cov
+    label: "Bickel & Levina"
+    title: "Covariance regularization by thresholding"
+    kind: "Paper"
+    meta: "Bickel, Levina. Annals of Statistics 36(6), 2008."
+    note: "Studies the thresholding estimator of a large covariance matrix and shows when it is consistent."
+    url: "https://projecteuclid.org/journals/annals-of-statistics/volume-36/issue-6/Covariance-regularization-by-thresholding/10.1214/08-AOS600.full"
+    link: "Read the paper"
+
+  # Econometric Theory
+  - id: qe
+    type: question
+    group: g_et
+    label: "When does a standard method quietly go wrong?"
+    short: "When do methods go wrong?"
+    kind: "Question"
+    note: "A regression model can overlook systematic patterns in the data. A standard estimator is biased in dynamic panels with few time periods. A standard bootstrap can overstate uncertainty."
+  - id: boot
+    type: concept
+    group: g_et
+    label: "Bootstrap inference"
+    kind: "Concept"
+    note: "Resampling the data to measure how uncertain an estimate is. Under covariate-adaptive randomization, a standard bootstrap can overstate that uncertainty."
+  - id: ls
+    type: person
+    group: g_et
+    label: "Liangjun Su"
+    kind: "Co-author"
+    note: "My PhD supervisor."
+  - id: teach
+    type: work
+    group: g_et
+    label: "Teaching econometrics"
+    kind: "Teaching"
+    meta: "Sun Yat-sen University, 2020 to 2023."
+    note: "Applied and theoretical econometrics for undergraduate and graduate students: explaining the methods and their assumptions to people with different levels of mathematical training."
+
+  # Econometric Theory / Specification testing
+  - id: c_spec
+    type: concept
+    group: g_sp
+    label: "Specification testing"
+    kind: "Concept"
+    note: "Checking whether a regression model is correctly specified, or whether it overlooks systematic patterns in the data."
+  - id: mdd
+    type: work
+    group: g_sp
+    label: "Economics Letters, 2017"
+    short: "EL 2017 paper"
+    title: "A martingale-difference-divergence-based test for specification"
+    kind: "My paper"
+    meta: "Liangjun Su and Xin Zheng. Economics Letters 156, 2017."
+    note: "A test of whether a regression model is correctly specified. In simulations with 10 or 20 explanatory variables, it was better at detecting misspecified models than the other tests compared."
+    url: "https://www.sciencedirect.com/science/article/abs/pii/S0165176517301805"
+    link: "View publication"
+  - id: sz
+    type: source
+    group: g_sp
+    label: "Shao & Zhang"
+    title: "Martingale difference correlation and its use in high-dimensional variable screening"
+    kind: "Paper"
+    meta: "Shao, Zhang. Journal of the American Statistical Association 109(507), 2014."
+    note: "Introduces martingale difference divergence, which measures whether the mean of one variable depends on another."
+    url: "https://ideas.repec.org/a/taf/jnlasa/v109y2014i507p1302-1318.html"
+    link: "View the paper"
+
+  # Econometric Theory / Panel data
+  - id: c_nick
+    type: concept
+    group: g_pd
+    label: "Nickell bias"
+    kind: "Concept"
+    note: "In a dynamic panel model with fixed effects, the standard within estimator is biased when there are few time periods."
+  - id: wp_pan
+    type: work
+    group: g_pd
+    label: "Working paper on dynamic panels"
+    short: "Dynamic panels paper"
+    kind: "Working paper"
+    note: "Work in progress on bias in dynamic panel data models."
+  - id: nick
+    type: source
+    group: g_pd
+    label: "Nickell (1981)"
+    title: "Biases in dynamic models with fixed effects"
+    kind: "Paper"
+    meta: "Nickell. Econometrica 49(6), 1981."
+    note: "The paper that derived this bias."
+    url: "https://www.econometricsociety.org/publications/econometrica/1981/11/01/biases-dynamic-models-fixed-effects"
+    link: "View the paper"
+
+  # AI & Data Science
+  - id: qa
+    type: question
+    group: g_ai
+    label: "Where does AI help, and what does a polished answer hide?"
+    short: "Where does AI help?"
+    kind: "Question"
+    note: "I’m interested in where AI helps, from framing a question and exploring data to writing code and explaining results. I also want to see which checks catch errors that a polished answer can hide."
+  - id: zj
+    type: person
+    group: g_ai
+    label: "Zhijing Jin"
+    kind: "Researcher"
+    note: "Causal reasoning with language models and responsible AI."
+    url: "https://zhijing-jin.com/"
+    link: "Visit the website"
+  - id: jz
+    type: person
+    group: g_ai
+    label: "James Zou"
+    kind: "Researcher"
+    note: "Reliable machine learning for biomedicine and health."
+    url: "https://www.james-zou.com/"
+    link: "Visit the website"
+
+  # AI & Data Science / Human–AI collaboration
+  - id: post
+    type: work
+    group: g_hai
+    label: "Response or Uplift?"
+    title: "Response or Uplift? Testing How Reliably LLMs Translate a Marketing Question"
+    kind: "My writing"
+    meta: "Human–AI Collaboration in an Uplift Project, Part 1.1"
+    note: "Three language models tackle the same ad-targeting question, ten times each. A randomized test changes how they frame it."
+    url: "/writing/2026/12/response-or-uplift/"
+    link: "Read the post"
+  - id: c_ctx
+    type: concept
+    group: g_hai
+    label: "Context beats the prompt"
+    kind: "Concept"
+    note: "One factual sentence, that a randomized holdout exists, moved two models from 0 of 10 to 10 of 10. The facts that decide the framing live in people’s heads, not in the question."
+  - id: c_rep
+    type: concept
+    group: g_hai
+    label: "Repetition is not a reliability check"
+    short: "Repetition is no check"
+    kind: "Concept"
+    note: "Each model was almost perfectly consistent with itself. The disagreement was between models. Asking several models exposes what asking one model ten times cannot."
+  - id: jag
+    type: source
+    group: g_hai
+    label: "The Jagged Frontier"
+    title: "Navigating the Jagged Technological Frontier"
+    kind: "Paper"
+    meta: "Dell’Acqua et al. Harvard Business School Working Paper 24-013, 2023."
+    note: "In a study with 758 consultants, those using GPT-4 on a task just outside the model’s competence were 19 percentage points less likely to reach the correct answer than those working without it."
+  - id: amb
+    type: source
+    group: g_hai
+    label: "Clarity Is Not Assumed"
+    title: "Clarity Is Not Assumed: Understanding LLM-Based Code Generation under Ambiguous Requirements"
+    kind: "Paper"
+    meta: "Yang et al. ASE 2026. arXiv:2604.21505."
+    note: "When requirements were ambiguous, pass rates in code generation dropped by 7.2 points on average, and the models could rarely say where the ambiguity was."
+    url: "https://arxiv.org/abs/2604.21505"
+    link: "View the paper"
+  - id: kab
+    type: source
+    group: g_hai
+    label: "Missing requirements"
+    title: "Can LLMs Identify Missing Elements in Requirements Elicitation?"
+    kind: "Paper"
+    meta: "Kabadi et al. ESEM 2026, LIPIcs 394."
+    note: "LLM-written user stories covered more of the missing requirements, while analysts wrote more precise ones."
+    url: "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.82"
+    link: "View the paper"
+
+  # Veridical Data Science
+  - id: qv
+    type: question
+    group: g_vds
+    label: "Does the result support the decision we want to make?"
+    short: "Does the result support it?"
+    kind: "Question"
+    note: "Does the dataset capture what we care about? Do the assumptions hold? Does the result support the decision we want to make?"
+  - id: by
+    type: person
+    group: g_vds
+    label: "Bin Yu"
+    kind: "Researcher"
+    note: "Statistical learning and veridical data science, including the PCS framework."
+    url: "https://binyu.stat.berkeley.edu/"
+    link: "Visit the website"
+  - id: vds
+    type: source
+    group: g_vds
+    label: "Veridical Data Science"
+    kind: "Book"
+    note: "Bin Yu and Rebecca L. Barter’s open-access guide to responsible data analysis and decision making."
+    url: "https://vdsbook.com/"
+    link: "Read the book"
+  - id: pcs
+    type: concept
+    group: g_vds
+    label: "PCS framework"
+    kind: "Concept"
+    note: "Predictability, computability and stability: three principles for judging whether a data-driven result can be trusted."
+  - id: nb
+    type: work
+    group: g_vds
+    label: "Starting an open notebook"
+    short: "Open notebook"
+    kind: "My writing"
+    note: "An open notebook on using AI in data science, checking its work, and deciding what the evidence supports."
+    url: "/writing/2026/11/starting-an-open-notebook/"
+    link: "Read the post"
+
+  # Outside of Work
+  - id: vid
+    type: work
+    group: g_out
+    label: "Short videos for German learners"
+    short: "Short videos"
+    kind: "My videos"
+    note: "I make short videos for people learning German."
+    url: "https://www.instagram.com/kindofgerman/"
+    link: "Watch on Instagram"
+  - id: beats
+    type: work
+    group: g_out
+    label: "Attention Beats"
+    title: "Attention Beats: What Making Short Videos Has Taught Me About Attention"
+    kind: "My writing"
+    note: "Two short videos helped me see how novelty, emotion, and changes in music can renew a viewer’s attention after the opening hook."
+    url: "/writing/2026/12/attention-beats/"
+    link: "Read the post"
+  - id: sprech
+    type: work
+    group: g_out
+    label: "Sprechprobe"
+    kind: "My project"
+    note: "Practice spoken German through scripted audio dialogues, with reviews scheduled according to your personal memory curve."
+    url: "https://github.com/ZhengNetLab/Sprechprobe"
+    link: "Open on GitHub"
+  - id: otto
+    type: work
+    group: g_out
+    label: "Ottonews"
+    kind: "My project"
+    note: "A daily German news briefing that learns your interests from article ratings and adjusts reading difficulty based on the words you look up."
+    url: "https://github.com/ZhengNetLab/Ottonews"
+    link: "Open on GitHub"
+
+lanes:
+  # From the home star to each core question
+  - [home, qc]
+  - [home, qn]
+  - [home, qe]
+  - [home, qa]
+  - [home, qv]
+  # Causal Inference
+  - [qc, qte]
+  - [qte, c_qte]
+  - [qte, c_car]
+  - [qte, yz]
+  - [c_car, bcs]
+  - [c_car, c_adj]
+  - [c_adj, uplift]
+  - [qc, q_up]
+  - [q_up, uplift]
+  - [q_up, c_rvu]
+  - [uplift, meta]
+  - [uplift, criteo]
+  - [uplift, c_qini]
+  - [c_qte, c_rvu]
+  # Networks & Risk
+  - [qn, q_hub]
+  - [q_hub, wp_ng]
+  - [wp_ng, c_vol]
+  - [qn, wp_cov]
+  - [wp_cov, c_thr]
+  - [wp_cov, bl]
+  # Econometric Theory
+  - [qe, c_spec]
+  - [c_spec, mdd]
+  - [mdd, sz]
+  - [qe, c_nick]
+  - [c_nick, wp_pan]
+  - [c_nick, nick]
+  - [qe, boot]
+  - [qe, teach]
+  - [ls, mdd]
+  # AI & Data Science
+  - [qa, post]
+  - [post, c_ctx]
+  - [post, c_rep]
+  - [post, jag]
+  - [post, amb]
+  - [post, kab]
+  - [qa, zj]
+  - [qa, jz]
+  # Veridical Data Science
+  - [qv, by]
+  - [qv, vds]
+  - [qv, pcs]
+  - [qv, nb]
+  - [by, vds]
+  - [pcs, vds]
+  # Outside of Work
+  - [vid, beats]
+  - [vid, sprech]
+  - [vid, otto]
+  - [sprech, otto]
+  # Between galaxies
+  - [meta, by]
+  - [nb, uplift]
+  - [zj, qc]
+  - [post, uplift]
+  - [nb, qa]
+  - [boot, qte]
+  - [c_spec, nb]
+  - [c_rep, pcs]
+  - [bl, meta]
+  - [teach, vid]
