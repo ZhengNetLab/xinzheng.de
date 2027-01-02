@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "history": [
     {"date": "2026-12-05", "followers": 1264, "views": 49706},
     {"date": "2026-12-06", "followers": 1477, "views": 53907},
@@ -25,9 +25,10 @@
     {"date": "2026-12-26", "followers": 7103, "views": 464857},
     {"date": "2026-12-27", "followers": 7255, "views": 476901},
     {"date": "2026-12-28", "followers": 7505, "views": 491145},
-    {"date": "2026-12-29", "followers": 8414, "views": 524658},
-    {"date": "2026-12-30", "followers": 9318, "views": 560106},
+    {"date": "2026-12-29", "followers": 8385, "views": 523756},
+    {"date": "2026-12-30", "followers": 9265, "views": 558290},
     {"date": "2026-12-31", "followers": 10183, "views": 593269},
-    {"date": "2027-01-01", "followers": 10646, "views": 611752}
+    {"date": "2027-01-01", "followers": 10646, "views": 611752},
+    {"date": "2027-01-02", "followers": 11488, "views": 640443}
   ]
 }
